@@ -158,6 +158,10 @@ cd backend-pathway && PYTHONPATH=. venv-pathway/bin/python -m pytest tests/
 npm run lint && npm run type-check && npm run build
 ```
 
+## Team
+
+Built by team HopOnCode (Varun, Shwetansh, Abinash and Gaurav) for the CraftVerse 2.0 hackathon. The integration layer was Gaurav's idea: FleetFusion reads the trackers and order systems a fleet already uses, through Traccar or plain HTTP, so it works alongside whatever product the company runs today instead of replacing it.
+
 ---
 
 Fleet data: derived from "Delivery truck trips data" (Kaggle, CC BY-SA 3.0). Contract penalty rates are illustrative.
