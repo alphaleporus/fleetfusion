@@ -160,7 +160,7 @@ npm run lint && npm run type-check && npm run build
 
 ## Team
 
-Built by team HopOnCode (Varun, Shwetansh, Abinash and Gaurav) for the CraftVerse 2.0 hackathon. The integration layer was Gaurav's idea: FleetFusion reads the trackers and order systems a fleet already uses, through Traccar or plain HTTP, so it works alongside whatever product the company runs today instead of replacing it.
+First built for GenAIverse 2025, where it won first place among 100+ teams, then extended at CraftVerse 2.0, a 24-hour national hackathon. Team HopOnCode: Varun, Shwetansh, Abinash and Gaurav. The integration layer was Gaurav's idea: FleetFusion reads the trackers and order systems a fleet already uses, through Traccar or plain HTTP, so it works alongside whatever product the company runs today instead of replacing it.
 
 ---
 
